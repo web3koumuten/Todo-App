@@ -1,0 +1,159 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  background: rgba(24, 24, 27, 0.5);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.form:focus-within {
+  border-color: var(--border-focus);
+  box-shadow: var(--shadow);
+  background: rgba(24, 24, 27, 0.8);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 100px;
+}
+
+.row {
+  display: flex;
+  border-top: 1px solid var(--border);
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.label {
+  font-size: 10px;
+  color: var(--text-3);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 8px 12px 0;
+}
+
+.titleInput {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 16px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+  transition: background 0.2s;
+}
+
+.titleInput::placeholder {
+  color: var(--text-3);
+  font-weight: 400;
+}
+
+.titleInput:focus {
+  outline: none;
+}
+
+.input,
+.select {
+  background: transparent;
+  border: none;
+  padding: 4px 12px 12px;
+  font-size: 13px;
+  color: var(--text);
+  width: 100%;
+  cursor: pointer;
+}
+
+.input:focus,
+.select:focus {
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--text-3);
+}
+
+.select option {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.input[type="datetime-local"] {
+  color: var(--text-2);
+}
+.input[type="datetime-local"]:focus {
+  color: var(--text);
+}
+
+.textarea {
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--border);
+  padding: 12px 16px;
+  font-size: 13px;
+  color: var(--text);
+  resize: none;
+  width: 100%;
+  line-height: 1.5;
+  transition: background 0.2s;
+}
+
+.textarea::placeholder {
+  color: var(--text-3);
+}
+
+.textarea:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: rgba(0, 0, 0, 0.2);
+  border-top: 1px solid var(--border);
+}
+
+.submitBtn {
+  background: var(--text);
+  color: var(--bg);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.submitBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.15);
+}
+
+.cancelBtn {
+  background: transparent;
+  color: var(--text-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cancelBtn:hover {
+  background: var(--surface-3);
+  color: var(--text);
+}
